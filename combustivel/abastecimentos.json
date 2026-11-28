@@ -5,7 +5,8 @@
     "valor": 121.42,
     "km": 86702.0,
     "preco_litro": 3.99,
-    "carro": "yaris"
+    "carro": "yaris",
+    "combustivel": "etanol"
   },
   {
     "carro": "tcross",
@@ -13,7 +14,8 @@
     "litros": 38.6,
     "valor": 154.01,
     "km": 106910.0,
-    "preco_litro": 3.99
+    "preco_litro": 3.99,
+    "combustivel": "etanol"
   },
   {
     "carro": "tcross",
@@ -21,7 +23,8 @@
     "litros": 45.88,
     "valor": 201.41,
     "km": 107243.0,
-    "preco_litro": 4.39
+    "preco_litro": 4.39,
+    "combustivel": "etanol"
   },
   {
     "carro": "tcross",
@@ -29,6 +32,16 @@
     "litros": 39.06,
     "valor": 175.38,
     "km": 107547.0,
-    "preco_litro": 4.49
+    "preco_litro": 4.49,
+    "combustivel": "etanol"
+  },
+  {
+    "carro": "tcross",
+    "combustivel": "gasolina",
+    "data": "2026-11-28",
+    "litros": 42.8,
+    "valor": 269.21,
+    "km": 107864.0,
+    "preco_litro": 6.29
   }
 ]
