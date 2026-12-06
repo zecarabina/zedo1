@@ -43,5 +43,14 @@
     "valor": 269.21,
     "km": 107864.0,
     "preco_litro": 6.29
+  },
+  {
+    "carro": "tcross",
+    "combustivel": "gasolina",
+    "data": "2026-12-05",
+    "litros": 47.08,
+    "valor": 319.67,
+    "km": 108276.0,
+    "preco_litro": 6.79
   }
 ]
